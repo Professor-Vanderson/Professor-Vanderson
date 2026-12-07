@@ -1,7 +1,7 @@
 # Olá, Sou Prof. Vanderson Bossi ! 
 ## Bem vindo ao meu perfil GitHub 👋
 
-- 🔭 Resumo profissional: Doutorando em Ensino de Ciências e Matemática e Mestre em Ensino de Ciências pela Universidade Cruzeiro do Sul e 
+- 🔭 Resumo profissional: Doutor em Ensino de Ciências e Matemática e Mestre em Ensino de Ciências pela Universidade Cruzeiro do Sul e 
   Especialista em Engenharia de Software pela Faculdade Impacta de Tecnologia e Tecnólogo em Informática pelo Instituto de Ensino Superior de Santo André - IESA.   
   Possuo experiência Desenvolvimento de Sistemas e Arquitetura de Software utilizando diversas tecnologias e atuo como docente em cursos de graduação desde 2013, 
   ministrando disciplinas de diversas tecnologias inclusive de análise de dados (Algoritmos para análise de Dados e programação estatística). 
