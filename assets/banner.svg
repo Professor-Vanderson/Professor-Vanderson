@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b172b"/><stop offset="1" stop-color="#23466a"/></linearGradient></defs>
+<rect width="1200" height="260" rx="18" fill="url(#bg)"/>
+<g fill="none" stroke="#8cb9e7" opacity=".22" stroke-width="1.5"><path d="M890 0v75h110v75h200M960 0v35h150v85h90M840 260v-65h110v-65h100v130M1100 260v-55h100"/><circle cx="890" cy="75" r="5"/><circle cx="1000" cy="150" r="5"/><circle cx="950" cy="195" r="5"/></g>
+<rect x="54" y="48" width="5" height="164" rx="2" fill="#79b6ed"/>
+<g font-family="Arial, Helvetica, sans-serif"><text x="80" y="72" font-size="17" letter-spacing="3" fill="#a8c9e8">TECNOLOGIA · EDUCAÇÃO · PESQUISA</text><text x="78" y="133" font-size="48" font-weight="bold" fill="#ffffff">Prof. Dr. Vanderson Bossi</text><text x="80" y="174" font-size="23" fill="#dce9f6">Engenheiro de Software | Professor Universitário | Pesquisador</text><text x="80" y="210" font-size="17" fill="#a8c9e8">Connecting software engineering, education and research.</text></g></svg>
